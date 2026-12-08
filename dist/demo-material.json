@@ -1,0 +1,992 @@
+{
+  "schemaVersion": 1,
+  "authors": [
+    {
+      "id": "demo-author",
+      "name": "デモ教材（架空ルール）",
+      "type": "self",
+      "description": "アプリの動作確認用に独自作成。実在の投資家には帰属しません。"
+    }
+  ],
+  "ruleSets": [
+    {
+      "id": "demo-rules",
+      "authorId": "demo-author",
+      "title": "架空の練習ルール",
+      "style": "common",
+      "version": "1.0",
+      "summary": "各問題で提示する条件だけを使って判断。実際の売買推奨ではありません。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "active": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "demo-001",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "相場環境",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "仮ルールでは「指数が25日移動平均線より上なら買い候補を検討する」とします。指数が線より下です。どうしますか？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "買い候補の検討を見送る",
+          "explanation": "検討条件を満たさないため、見送ります。"
+        },
+        {
+          "id": "o2",
+          "text": "必ず買う",
+          "explanation": "「必ず買う」は問題文の条件・計算に一致しません。検討条件を満たさないため、見送ります。"
+        },
+        {
+          "id": "o3",
+          "text": "保有資金を全額投入する",
+          "explanation": "「保有資金を全額投入する」は問題文の条件・計算に一致しません。検討条件を満たさないため、見送ります。"
+        },
+        {
+          "id": "o4",
+          "text": "指数の位置を無視する",
+          "explanation": "「指数の位置を無視する」は問題文の条件・計算に一致しません。検討条件を満たさないため、見送ります。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "検討条件を満たさないため、見送ります。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-002",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "相場環境",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "仮ルールでは「寄り付き後15分は観察のみ」とします。寄り付きから5分後の行動は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "すぐ新規購入する",
+          "explanation": "「すぐ新規購入する」は問題文の条件・計算に一致しません。15分が経過していないため観察を続けます。"
+        },
+        {
+          "id": "o2",
+          "text": "観察を続ける",
+          "explanation": "15分が経過していないため観察を続けます。"
+        },
+        {
+          "id": "o3",
+          "text": "価格だけで買う",
+          "explanation": "「価格だけで買う」は問題文の条件・計算に一致しません。15分が経過していないため観察を続けます。"
+        },
+        {
+          "id": "o4",
+          "text": "ルールを取り消す",
+          "explanation": "「ルールを取り消す」は問題文の条件・計算に一致しません。15分が経過していないため観察を続けます。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "15分が経過していないため観察を続けます。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-003",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "テクニカル",
+      "difficulty": 1,
+      "type": "calculation",
+      "prompt": "終値が100円、110円、120円の3日間です。単純平均はいくらですか？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "100円",
+          "explanation": "「100円」は問題文の条件・計算に一致しません。(100＋110＋120)÷3＝110円です。"
+        },
+        {
+          "id": "o2",
+          "text": "105円",
+          "explanation": "「105円」は問題文の条件・計算に一致しません。(100＋110＋120)÷3＝110円です。"
+        },
+        {
+          "id": "o3",
+          "text": "110円",
+          "explanation": "(100＋110＋120)÷3＝110円です。"
+        },
+        {
+          "id": "o4",
+          "text": "120円",
+          "explanation": "「120円」は問題文の条件・計算に一致しません。(100＋110＋120)÷3＝110円です。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "(100＋110＋120)÷3＝110円です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-004",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "テクニカル",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "仮ルールは「終値が前日高値を上回ったときだけ候補にする」です。前日高値1,000円、当日終値990円の場合は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "条件を満たす",
+          "explanation": "「条件を満たす」は問題文の条件・計算に一致しません。990円は1,000円を上回っていません。"
+        },
+        {
+          "id": "o2",
+          "text": "上昇を保証する",
+          "explanation": "「上昇を保証する」は問題文の条件・計算に一致しません。990円は1,000円を上回っていません。"
+        },
+        {
+          "id": "o3",
+          "text": "全額買う",
+          "explanation": "「全額買う」は問題文の条件・計算に一致しません。990円は1,000円を上回っていません。"
+        },
+        {
+          "id": "o4",
+          "text": "条件を満たさない",
+          "explanation": "990円は1,000円を上回っていません。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "990円は1,000円を上回っていません。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-005",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "エントリー",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "仮ルールは「条件Aと条件Bの両方が成立した場合だけエントリー」です。Aのみ成立しています。",
+      "options": [
+        {
+          "id": "o1",
+          "text": "見送る",
+          "explanation": "両方の成立が必要です。"
+        },
+        {
+          "id": "o2",
+          "text": "エントリーする",
+          "explanation": "「エントリーする」は問題文の条件・計算に一致しません。両方の成立が必要です。"
+        },
+        {
+          "id": "o3",
+          "text": "倍の数量にする",
+          "explanation": "「倍の数量にする」は問題文の条件・計算に一致しません。両方の成立が必要です。"
+        },
+        {
+          "id": "o4",
+          "text": "Bは無視する",
+          "explanation": "「Bは無視する」は問題文の条件・計算に一致しません。両方の成立が必要です。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "両方の成立が必要です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-006",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "エントリー",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "仮ルールでは売買代金が基準以上、かつ価格条件を満たすことが必要です。価格条件のみ成立しています。",
+      "options": [
+        {
+          "id": "o1",
+          "text": "少額なら必ず買う",
+          "explanation": "「少額なら必ず買う」は問題文の条件・計算に一致しません。売買代金の条件が満たされていません。"
+        },
+        {
+          "id": "o2",
+          "text": "見送る",
+          "explanation": "売買代金の条件が満たされていません。"
+        },
+        {
+          "id": "o3",
+          "text": "数量を増やす",
+          "explanation": "「数量を増やす」は問題文の条件・計算に一致しません。売買代金の条件が満たされていません。"
+        },
+        {
+          "id": "o4",
+          "text": "無条件で買う",
+          "explanation": "「無条件で買う」は問題文の条件・計算に一致しません。売買代金の条件が満たされていません。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "売買代金の条件が満たされていません。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-007",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "利確・損切り",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "仮ルールでは買値1,000円から5%下を損切り目安にします。目安はいくらですか？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "900円",
+          "explanation": "「900円」は問題文の条件・計算に一致しません。1,000×(1−0.05)＝950円です。"
+        },
+        {
+          "id": "o2",
+          "text": "995円",
+          "explanation": "「995円」は問題文の条件・計算に一致しません。1,000×(1−0.05)＝950円です。"
+        },
+        {
+          "id": "o3",
+          "text": "950円",
+          "explanation": "1,000×(1−0.05)＝950円です。"
+        },
+        {
+          "id": "o4",
+          "text": "1,050円",
+          "explanation": "「1,050円」は問題文の条件・計算に一致しません。1,000×(1−0.05)＝950円です。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "1,000×(1−0.05)＝950円です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-008",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "利確・損切り",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "仮ルールでは買値2,000円から3%上を利確目安にします。目安はいくらですか？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "2,003円",
+          "explanation": "「2,003円」は問題文の条件・計算に一致しません。2,000×1.03＝2,060円です。"
+        },
+        {
+          "id": "o2",
+          "text": "2,030円",
+          "explanation": "「2,030円」は問題文の条件・計算に一致しません。2,000×1.03＝2,060円です。"
+        },
+        {
+          "id": "o3",
+          "text": "1,940円",
+          "explanation": "「1,940円」は問題文の条件・計算に一致しません。2,000×1.03＝2,060円です。"
+        },
+        {
+          "id": "o4",
+          "text": "2,060円",
+          "explanation": "2,000×1.03＝2,060円です。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "2,000×1.03＝2,060円です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-009",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "資金管理",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "練習用資金100万円の1%を1回の許容損失とします。許容損失はいくらですか？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1万円",
+          "explanation": "1,000,000×0.01＝10,000円です。"
+        },
+        {
+          "id": "o2",
+          "text": "1,000円",
+          "explanation": "「1,000円」は問題文の条件・計算に一致しません。1,000,000×0.01＝10,000円です。"
+        },
+        {
+          "id": "o3",
+          "text": "10万円",
+          "explanation": "「10万円」は問題文の条件・計算に一致しません。1,000,000×0.01＝10,000円です。"
+        },
+        {
+          "id": "o4",
+          "text": "100万円",
+          "explanation": "「100万円」は問題文の条件・計算に一致しません。1,000,000×0.01＝10,000円です。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "1,000,000×0.01＝10,000円です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-010",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "資金管理",
+      "difficulty": 3,
+      "type": "calculation",
+      "prompt": "許容損失1万円、1株あたりの想定損失50円です。費用を除く最大株数は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "100株",
+          "explanation": "「100株」は問題文の条件・計算に一致しません。10,000÷50＝200株です。"
+        },
+        {
+          "id": "o2",
+          "text": "200株",
+          "explanation": "10,000÷50＝200株です。"
+        },
+        {
+          "id": "o3",
+          "text": "500株",
+          "explanation": "「500株」は問題文の条件・計算に一致しません。10,000÷50＝200株です。"
+        },
+        {
+          "id": "o4",
+          "text": "1,000株",
+          "explanation": "「1,000株」は問題文の条件・計算に一致しません。10,000÷50＝200株です。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "10,000÷50＝200株です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-011",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "投資心理",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "仮ルールでは「損失の直後は5分休憩する」とします。損失を確定した直後は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "直ちに倍の数量で取引",
+          "explanation": "「直ちに倍の数量で取引」は問題文の条件・計算に一致しません。決めた休憩を実行します。"
+        },
+        {
+          "id": "o2",
+          "text": "根拠なく買い直す",
+          "explanation": "「根拠なく買い直す」は問題文の条件・計算に一致しません。決めた休憩を実行します。"
+        },
+        {
+          "id": "o3",
+          "text": "5分休憩する",
+          "explanation": "決めた休憩を実行します。"
+        },
+        {
+          "id": "o4",
+          "text": "損失を記録しない",
+          "explanation": "「損失を記録しない」は問題文の条件・計算に一致しません。決めた休憩を実行します。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "決めた休憩を実行します。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-012",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "投資心理",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "仮ルールでは「毎回、判断根拠を記録する」とします。利益で終わった取引は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "記録不要",
+          "explanation": "「記録不要」は問題文の条件・計算に一致しません。利益・損失にかかわらず毎回記録します。"
+        },
+        {
+          "id": "o2",
+          "text": "金額だけ隠す",
+          "explanation": "「金額だけ隠す」は問題文の条件・計算に一致しません。利益・損失にかかわらず毎回記録します。"
+        },
+        {
+          "id": "o3",
+          "text": "記憶だけに頼る",
+          "explanation": "「記憶だけに頼る」は問題文の条件・計算に一致しません。利益・損失にかかわらず毎回記録します。"
+        },
+        {
+          "id": "o4",
+          "text": "判断根拠も記録する",
+          "explanation": "利益・損失にかかわらず毎回記録します。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "利益・損失にかかわらず毎回記録します。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-013",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "エントリー",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "仮ルールは「10時以降、出来高条件成立、価格条件成立」のすべてが必要です。9時50分で他の2条件が成立しています。",
+      "options": [
+        {
+          "id": "o1",
+          "text": "時間条件が未達なので見送る",
+          "explanation": "10時以降という条件が未達です。"
+        },
+        {
+          "id": "o2",
+          "text": "購入する",
+          "explanation": "「購入する」は問題文の条件・計算に一致しません。10時以降という条件が未達です。"
+        },
+        {
+          "id": "o3",
+          "text": "数量を2倍にする",
+          "explanation": "「数量を2倍にする」は問題文の条件・計算に一致しません。10時以降という条件が未達です。"
+        },
+        {
+          "id": "o4",
+          "text": "時間条件を無視する",
+          "explanation": "「時間条件を無視する」は問題文の条件・計算に一致しません。10時以降という条件が未達です。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "10時以降という条件が未達です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-014",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "利確・損切り",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "1,200円で100株購入し、1,150円で全株売却。費用を除いた損益は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "5,000円の利益",
+          "explanation": "「5,000円の利益」は問題文の条件・計算に一致しません。(1,150−1,200)×100＝−5,000円です。"
+        },
+        {
+          "id": "o2",
+          "text": "5,000円の損失",
+          "explanation": "(1,150−1,200)×100＝−5,000円です。"
+        },
+        {
+          "id": "o3",
+          "text": "50円の損失",
+          "explanation": "「50円の損失」は問題文の条件・計算に一致しません。(1,150−1,200)×100＝−5,000円です。"
+        },
+        {
+          "id": "o4",
+          "text": "50,000円の損失",
+          "explanation": "「50,000円の損失」は問題文の条件・計算に一致しません。(1,150−1,200)×100＝−5,000円です。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "(1,150−1,200)×100＝−5,000円です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-015",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "利確・損切り",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "800円で200株購入し、850円で全株売却。費用を除いた損益は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "100円の利益",
+          "explanation": "「100円の利益」は問題文の条件・計算に一致しません。(850−800)×200＝10,000円です。"
+        },
+        {
+          "id": "o2",
+          "text": "5,000円の利益",
+          "explanation": "「5,000円の利益」は問題文の条件・計算に一致しません。(850−800)×200＝10,000円です。"
+        },
+        {
+          "id": "o3",
+          "text": "10,000円の利益",
+          "explanation": "(850−800)×200＝10,000円です。"
+        },
+        {
+          "id": "o4",
+          "text": "10,000円の損失",
+          "explanation": "「10,000円の損失」は問題文の条件・計算に一致しません。(850−800)×200＝10,000円です。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "(850−800)×200＝10,000円です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-016",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "資金管理",
+      "difficulty": 3,
+      "type": "calculation",
+      "prompt": "想定利益150円、想定損失50円（いずれも1株あたり）。利益÷損失の比率は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1倍",
+          "explanation": "「1倍」は問題文の条件・計算に一致しません。150÷50＝3倍です。"
+        },
+        {
+          "id": "o2",
+          "text": "2倍",
+          "explanation": "「2倍」は問題文の条件・計算に一致しません。150÷50＝3倍です。"
+        },
+        {
+          "id": "o3",
+          "text": "0.3倍",
+          "explanation": "「0.3倍」は問題文の条件・計算に一致しません。150÷50＝3倍です。"
+        },
+        {
+          "id": "o4",
+          "text": "3倍",
+          "explanation": "150÷50＝3倍です。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "150÷50＝3倍です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-017",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "相場環境",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "仮ルールでは「翌日に決算発表がある銘柄を新規購入しない」とします。翌日に決算予定の銘柄は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "新規購入を見送る",
+          "explanation": "この問題のルールでは新規購入を見送ります。"
+        },
+        {
+          "id": "o2",
+          "text": "必ず新規購入する",
+          "explanation": "「必ず新規購入する」は問題文の条件・計算に一致しません。この問題のルールでは新規購入を見送ります。"
+        },
+        {
+          "id": "o3",
+          "text": "全額投入する",
+          "explanation": "「全額投入する」は問題文の条件・計算に一致しません。この問題のルールでは新規購入を見送ります。"
+        },
+        {
+          "id": "o4",
+          "text": "予定を無視する",
+          "explanation": "「予定を無視する」は問題文の条件・計算に一致しません。この問題のルールでは新規購入を見送ります。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "この問題のルールでは新規購入を見送ります。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-018",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "テクニカル",
+      "difficulty": 1,
+      "type": "calculation",
+      "prompt": "始値1,000円、高値1,050円、安値980円、終値1,020円です。高値と安値の差は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "20円",
+          "explanation": "「20円」は問題文の条件・計算に一致しません。1,050−980＝70円です。"
+        },
+        {
+          "id": "o2",
+          "text": "70円",
+          "explanation": "1,050−980＝70円です。"
+        },
+        {
+          "id": "o3",
+          "text": "50円",
+          "explanation": "「50円」は問題文の条件・計算に一致しません。1,050−980＝70円です。"
+        },
+        {
+          "id": "o4",
+          "text": "30円",
+          "explanation": "「30円」は問題文の条件・計算に一致しません。1,050−980＝70円です。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "1,050−980＝70円です。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-019",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "エントリー",
+      "difficulty": 4,
+      "type": "text",
+      "prompt": "仮ルールは「指数条件・銘柄条件が成立し、許容損失内」の場合に限り購入検討。前2条件は成立、想定損失は上限超過です。",
+      "options": [
+        {
+          "id": "o1",
+          "text": "そのまま買う",
+          "explanation": "「そのまま買う」は問題文の条件・計算に一致しません。許容損失の条件を満たさない数量では購入しません。"
+        },
+        {
+          "id": "o2",
+          "text": "損失上限を無視する",
+          "explanation": "「損失上限を無視する」は問題文の条件・計算に一致しません。許容損失の条件を満たさない数量では購入しません。"
+        },
+        {
+          "id": "o3",
+          "text": "その数量での購入を見送る",
+          "explanation": "許容損失の条件を満たさない数量では購入しません。"
+        },
+        {
+          "id": "o4",
+          "text": "数量をさらに増やす",
+          "explanation": "「数量をさらに増やす」は問題文の条件・計算に一致しません。許容損失の条件を満たさない数量では購入しません。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "許容損失の条件を満たさない数量では購入しません。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "demo-020",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "投資心理",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "この練習では将来の値動きではなく提示ルールへの適合を採点します。正しく評価する基準は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "結果だけで判断する",
+          "explanation": "「結果だけで判断する」は問題文の条件・計算に一致しません。提示されたルールと当時利用可能な情報で判断します。"
+        },
+        {
+          "id": "o2",
+          "text": "偶然の利益だけを見る",
+          "explanation": "「偶然の利益だけを見る」は問題文の条件・計算に一致しません。提示されたルールと当時利用可能な情報で判断します。"
+        },
+        {
+          "id": "o3",
+          "text": "他人の利益と比較する",
+          "explanation": "「他人の利益と比較する」は問題文の条件・計算に一致しません。提示されたルールと当時利用可能な情報で判断します。"
+        },
+        {
+          "id": "o4",
+          "text": "当時の情報と提示ルールを照合する",
+          "explanation": "提示されたルールと当時利用可能な情報で判断します。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "提示されたルールと当時利用可能な情報で判断します。",
+      "sources": [
+        {
+          "title": "独自デモ教材・架空の練習ルール v1.0",
+          "locator": "各問題文の条件",
+          "note": "動作確認専用。実在の投資家の見解や売買推奨ではありません。手数料・税金・滑りは計算対象外。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "active": true
+    }
+  ],
+  "assets": []
+}

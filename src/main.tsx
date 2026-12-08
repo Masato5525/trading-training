@@ -1,0 +1,10 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App';
+import { AppUpdate } from './components/AppUpdate';
+import './style.css';
+import './chart.css';
+import './terminal.css';
+import './monster.css';
+import './visual.css';
+ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><AppUpdate/><App/></React.StrictMode>);
