@@ -1,0 +1,5226 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "isshi-study-v1-001",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "株価が3,000円のA社と500円のB社があります。企業規模を比較するために最も直接的に確認する指標は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "株価だけ",
+          "explanation": "発行株式数が異なるため比較できない。"
+        },
+        {
+          "id": "o2",
+          "text": "配当利回り",
+          "explanation": "株価に対する配当の割合である。"
+        },
+        {
+          "id": "o3",
+          "text": "時価総額",
+          "explanation": "時価総額は株価と株式数の積で、株主資本の市場評価額を比較できます。"
+        },
+        {
+          "id": "o4",
+          "text": "1日の出来高だけ",
+          "explanation": "取引量であり企業規模ではない。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "時価総額は株価と株式数の積で、株主資本の市場評価額を比較できます。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：時価総額",
+          "locator": "https://www.jpx.co.jp/glossary/sa/179.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-002",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 1,
+      "type": "calculation",
+      "prompt": "株価2,500円、発行済株式数4億株と仮定したときの時価総額は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "4億円",
+          "explanation": "株価を掛けていない。"
+        },
+        {
+          "id": "o2",
+          "text": "1兆円",
+          "explanation": "2,500×400,000,000=1,000,000,000,000円（1兆円）です。"
+        },
+        {
+          "id": "o3",
+          "text": "1,000億円",
+          "explanation": "桁が1つ小さい。"
+        },
+        {
+          "id": "o4",
+          "text": "10兆円",
+          "explanation": "桁が1つ大きい。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "2,500×400,000,000=1,000,000,000,000円（1兆円）です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：時価総額",
+          "locator": "https://www.jpx.co.jp/glossary/sa/179.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-003",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "TOPIXの規模別分類で大型株を選ぶ際に使われる主な観点は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "社名の知名度順",
+          "explanation": "知名度による分類ではない。"
+        },
+        {
+          "id": "o2",
+          "text": "株価が高い順",
+          "explanation": "株価の高さだけではない。"
+        },
+        {
+          "id": "o3",
+          "text": "配当利回り順",
+          "explanation": "配当水準による分類ではない。"
+        },
+        {
+          "id": "o4",
+          "text": "時価総額と流動性",
+          "explanation": "TOPIX100は規模別の大型株区分です。時価総額と流動性が分類に関わり、固定の1兆円基準ではありません。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "TOPIX100は規模別の大型株区分です。時価総額と流動性が分類に関わり、固定の1兆円基準ではありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：規模別株価指数",
+          "locator": "https://www.jpx.co.jp/glossary/ka/105.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-004",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 1,
+      "type": "calculation",
+      "prompt": "前営業日終値2,400円、現在値2,460円。前日比の騰落率は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "−2.5%",
+          "explanation": "価格は上昇している。"
+        },
+        {
+          "id": "o2",
+          "text": "+60%",
+          "explanation": "60は円の変化額。"
+        },
+        {
+          "id": "o3",
+          "text": "+2.44%",
+          "explanation": "現在値で割っている。"
+        },
+        {
+          "id": "o4",
+          "text": "+2.5%",
+          "explanation": "(2,460−2,400)÷2,400×100=2.5%です。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "(2,460−2,400)÷2,400×100=2.5%です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-005",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "流動性が低い銘柄で注文を出すとき、特に注意すべきことは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "希望価格・数量で成立しにくい場合がある",
+          "explanation": "取引相手が少ないと板が薄く、価格差や価格の滑りが大きくなる場合があります。"
+        },
+        {
+          "id": "o2",
+          "text": "手数料が必ず無料になる",
+          "explanation": "取引料金は別の条件。"
+        },
+        {
+          "id": "o3",
+          "text": "時価総額が必ずゼロになる",
+          "explanation": "流動性と企業価値は異なる。"
+        },
+        {
+          "id": "o4",
+          "text": "株価は必ず上がる",
+          "explanation": "流動性は方向を保証しない。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "取引相手が少ないと板が薄く、価格差や価格の滑りが大きくなる場合があります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-006",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 1,
+      "type": "calculation",
+      "prompt": "株価1,800円、1株当たり年間利益（EPS）120円。PERは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "6.67倍",
+          "explanation": "EPSを株価で割った割合に相当する。"
+        },
+        {
+          "id": "o2",
+          "text": "120倍",
+          "explanation": "EPSの金額を倍率と混同。"
+        },
+        {
+          "id": "o3",
+          "text": "15倍",
+          "explanation": "PER=株価÷EPS=1,800÷120=15倍です。利益がマイナスの場合は通常の倍率比較に注意します。"
+        },
+        {
+          "id": "o4",
+          "text": "1,680倍",
+          "explanation": "差額ではない。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "PER=株価÷EPS=1,800÷120=15倍です。利益がマイナスの場合は通常の倍率比較に注意します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：株価収益率",
+          "locator": "https://www.jpx.co.jp/glossary/ka/73.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-007",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 1,
+      "type": "calculation",
+      "prompt": "株価1,500円、1株当たり純資産（BPS）1,000円。PBRは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "15倍",
+          "explanation": "小数点の位置が異なる。"
+        },
+        {
+          "id": "o2",
+          "text": "0.67倍",
+          "explanation": "分子と分母が逆。"
+        },
+        {
+          "id": "o3",
+          "text": "500倍",
+          "explanation": "差額は500円。"
+        },
+        {
+          "id": "o4",
+          "text": "1.5倍",
+          "explanation": "PBR=株価÷BPS=1.5倍。低いだけで割安とは断定できません。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "PBR=株価÷BPS=1.5倍。低いだけで割安とは断定できません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：PBR",
+          "locator": "https://www.jpx.co.jp/glossary/o-u/571.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-008",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "現物取引と信用取引の主な違いは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "信用は必ず利益が出る",
+          "explanation": "損失や追加負担もあり得る。"
+        },
+        {
+          "id": "o2",
+          "text": "信用取引では資金や株式を借りる仕組みがある",
+          "explanation": "現物買いは原則として購入資金を用意して株式を取得します。信用取引は借入を伴い、レバレッジ等のリスクがあります。"
+        },
+        {
+          "id": "o3",
+          "text": "現物は注文が不要",
+          "explanation": "現物も注文・約定が必要。"
+        },
+        {
+          "id": "o4",
+          "text": "現物では株価が下落しない",
+          "explanation": "現物も価格変動リスクがある。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "現物買いは原則として購入資金を用意して株式を取得します。信用取引は借入を伴い、レバレッジ等のリスクがあります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：信用取引",
+          "locator": "https://www.jpx.co.jp/glossary/sa/232.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-009",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "PTSで表示された価格と取引所の終値について適切な説明は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "取引場所や時点が異なるので価格・流動性が異なり得る",
+          "explanation": "PTSは取引所とは別の売買システムです。価格を確認するときは市場、時刻、板、出来高を区別します。"
+        },
+        {
+          "id": "o2",
+          "text": "取引所終値はPTS価格で自動訂正される",
+          "explanation": "異なる取引場所の価格である。"
+        },
+        {
+          "id": "o3",
+          "text": "PTSの取引はすべて無効",
+          "explanation": "別の取引システムで成立する。"
+        },
+        {
+          "id": "o4",
+          "text": "PTS価格は翌営業日の始値と必ず一致する",
+          "explanation": "翌日の注文状況次第で変わる。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "PTSは取引所とは別の売買システムです。価格を確認するときは市場、時刻、板、出来高を区別します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所金融商品取引法研究 第6号：PTS制度",
+          "locator": "https://www.jpx.co.jp/corporate/research-study/research-group/nlsgeu0000018el5-att/06.pdf#page=43",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-010",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "株式の基礎・専門用語",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "学習用の監視条件を「時価総額1兆円以上、1日売買代金100億円以上」とした。時価総額2兆円、売買代金80億円の銘柄は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "時価総額も未達",
+          "explanation": "2兆円は1兆円以上。"
+        },
+        {
+          "id": "o2",
+          "text": "売買代金だけ条件内",
+          "explanation": "規模の方が達成している。"
+        },
+        {
+          "id": "o3",
+          "text": "企業規模は条件内だが売買代金が未達",
+          "explanation": "企業規模と当日の取引の活発さは別の指標です。この条件は学習用の任意基準です。"
+        },
+        {
+          "id": "o4",
+          "text": "両条件を満たす",
+          "explanation": "80億円は100億円未満。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "企業規模と当日の取引の活発さは別の指標です。この条件は学習用の任意基準です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：時価総額",
+          "locator": "https://www.jpx.co.jp/glossary/sa/179.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "日本取引所グループ：売買代金",
+          "locator": "https://www.jpx.co.jp/glossary/ha/357.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-011",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ローソク足・足種",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "日足チャートのローソク足1本は何を表す？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "当日の出来高だけ",
+          "explanation": "価格の4本値を表す。"
+        },
+        {
+          "id": "o2",
+          "text": "1週間の値動き",
+          "explanation": "週足の説明。"
+        },
+        {
+          "id": "o3",
+          "text": "1営業日の始値・高値・安値・終値",
+          "explanation": "1営業日の価格情報を1本に集約します。日中の値動きの順序までは分かりません。"
+        },
+        {
+          "id": "o4",
+          "text": "1回の約定",
+          "explanation": "日足は期間中の取引を集計する。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "1営業日の価格情報を1本に集約します。日中の値動きの順序までは分かりません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-012",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ローソク足・足種",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "「日足・6ヶ月」という表示条件の意味は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1本が1時間",
+          "explanation": "これは時間足。"
+        },
+        {
+          "id": "o2",
+          "text": "6本の日足だけ",
+          "explanation": "営業日の数だけ足が並ぶ。"
+        },
+        {
+          "id": "o3",
+          "text": "1本が6ヶ月",
+          "explanation": "足種と表示期間が異なる。"
+        },
+        {
+          "id": "o4",
+          "text": "1本が1営業日で、約6ヶ月の期間を表示",
+          "explanation": "足種は1本の集計単位、表示期間は画面に映す範囲です。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "足種は1本の集計単位、表示期間は画面に映す範囲です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-013",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ローソク足・足種",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "始値1,250円、終値1,210円のローソク足は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "陽線",
+          "explanation": "終値が始値より低い。"
+        },
+        {
+          "id": "o2",
+          "text": "陰線",
+          "explanation": "陰線は同じ足の始値より終値が低い状態です。前日比とは別です。"
+        },
+        {
+          "id": "o3",
+          "text": "必ず前日比マイナス",
+          "explanation": "前日終値が不明。"
+        },
+        {
+          "id": "o4",
+          "text": "十字線",
+          "explanation": "始値と終値に差がある。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "陰線は同じ足の始値より終値が低い状態です。前日比とは別です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-014",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ローソク足・足種",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "始値2,820円、高値3,200円、安値2,600円、終値2,950円。上ヒゲ・実体・下ヒゲの長さは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "380円・130円・350円",
+          "explanation": "始値と終値の上下を混同。"
+        },
+        {
+          "id": "o2",
+          "text": "250円・130円・220円",
+          "explanation": "上ヒゲ=高値−max(始値,終値)、実体=絶対差、下ヒゲ=min(始値,終値)−安値です。"
+        },
+        {
+          "id": "o3",
+          "text": "600円・130円・0円",
+          "explanation": "高値−安値は全体の値幅。"
+        },
+        {
+          "id": "o4",
+          "text": "130円・250円・220円",
+          "explanation": "実体と上ヒゲが逆。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "上ヒゲ=高値−max(始値,終値)、実体=絶対差、下ヒゲ=min(始値,終値)−安値です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-015",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ローソク足・足種",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "次の4本値で成立しないものは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "始値3,400、高値3,200、安値2,500、終値2,800",
+          "explanation": "高値は始値と終値以上、安値は始値と終値以下でなければなりません。"
+        },
+        {
+          "id": "o2",
+          "text": "始値3,000、高値3,200、安値2,500、終値2,800",
+          "explanation": "高値・安値の範囲内。"
+        },
+        {
+          "id": "o3",
+          "text": "始値2,800、高値3,200、安値2,500、終値3,000",
+          "explanation": "整合している。"
+        },
+        {
+          "id": "o4",
+          "text": "始値2,900、高値2,900、安値2,900、終値2,900",
+          "explanation": "値動きがない場合に成立し得る。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "高値は始値と終値以上、安値は始値と終値以下でなければなりません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-016",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ローソク足・足種",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "前日終値1,000円、当日始値900円、当日終値950円。この日足と前日比の組み合わせは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "陰線・前日比プラス",
+          "explanation": "どちらも条件と逆。"
+        },
+        {
+          "id": "o2",
+          "text": "陽線・前日比マイナス",
+          "explanation": "950>900なので陽線、950<1,000なので前日比は−5%です。"
+        },
+        {
+          "id": "o3",
+          "text": "陰線・前日比マイナス",
+          "explanation": "始値より終値が高い。"
+        },
+        {
+          "id": "o4",
+          "text": "陽線・前日比プラス",
+          "explanation": "前日終値より低い。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "950>900なので陽線、950<1,000なので前日比は−5%です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-017",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ローソク足・足種",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "ローソク足で長い下ヒゲが生じたときに読み取れる事実は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "売り注文が存在しなかった",
+          "explanation": "安値への下落も生じている。"
+        },
+        {
+          "id": "o2",
+          "text": "安値から始値・終値の低い方まで価格が戻った",
+          "explanation": "長い下ヒゲは期間中の下落が一定程度戻された形です。底打ちの保証ではありません。"
+        },
+        {
+          "id": "o3",
+          "text": "翌日必ず上昇する",
+          "explanation": "未来は確定しない。"
+        },
+        {
+          "id": "o4",
+          "text": "出来高が必ず倍増した",
+          "explanation": "足の形だけでは不明。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "長い下ヒゲは期間中の下落が一定程度戻された形です。底打ちの保証ではありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-018",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ローソク足・足種",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "月曜始値1,000円、週中最高値1,150円、週中最安値980円、金曜終値1,100円。週足の4本値は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1,000・1,150・980・1,100円",
+          "explanation": "週足は最初の取引の始値、期間最高値、期間最安値、最後の取引の終値を使います。"
+        },
+        {
+          "id": "o2",
+          "text": "1,000・1,100・980・1,150円",
+          "explanation": "週中の最高値と終値を混同。"
+        },
+        {
+          "id": "o3",
+          "text": "1,100・1,150・980・1,000円",
+          "explanation": "始値と終値が逆。"
+        },
+        {
+          "id": "o4",
+          "text": "1,000・1,150・1,100・980円",
+          "explanation": "安値と終値が逆。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "週足は最初の取引の始値、期間最高値、期間最安値、最後の取引の終値を使います。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-019",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "ローソク足・足種",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "5分足から15分足へ3本を集約するとき、出来高はどう求める？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "3本の出来高の合計",
+          "explanation": "同じ取引データを重複なく集計した場合、15分の出来高は対応する5分足3本の合計です。"
+        },
+        {
+          "id": "o2",
+          "text": "最高値で割る",
+          "explanation": "無関係な計算。"
+        },
+        {
+          "id": "o3",
+          "text": "最初の足だけ",
+          "explanation": "残りの取引を除外する。"
+        },
+        {
+          "id": "o4",
+          "text": "3本の平均",
+          "explanation": "期間全体の成立株数にならない。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "同じ取引データを重複なく集計した場合、15分の出来高は対応する5分足3本の合計です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-020",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "ローソク足・足種",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "前営業日高値1,020円に対し、翌日の安値が1,080円だった。チャート上のこの状態は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "十字線",
+          "explanation": "始値と終値は不明。"
+        },
+        {
+          "id": "o2",
+          "text": "上方向の窓が開いた状態",
+          "explanation": "当日の安値が前日の高値を上回り、価格帯に空白が生じています。窓が必ず埋まるわけではありません。"
+        },
+        {
+          "id": "o3",
+          "text": "窓埋めが完了した状態",
+          "explanation": "両日の値幅が重なっていない。"
+        },
+        {
+          "id": "o4",
+          "text": "下方向の窓",
+          "explanation": "翌日の値幅の方が上にある。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "当日の安値が前日の高値を上回り、価格帯に空白が生じています。窓が必ず埋まるわけではありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-021",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "主要な高値が1,100→1,180→1,250円、安値が1,000→1,060→1,130円と推移。最も整合するトレンドは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "下落トレンド",
+          "explanation": "高値も安値も上がっている。"
+        },
+        {
+          "id": "o2",
+          "text": "横ばい",
+          "explanation": "価格の中心が上方へ移動。"
+        },
+        {
+          "id": "o3",
+          "text": "判定にはPERしか使えない",
+          "explanation": "価格構造から判断可能。"
+        },
+        {
+          "id": "o4",
+          "text": "上昇トレンド",
+          "explanation": "主要な高値・安値がともに切り上がっています。ただし将来の上昇は保証されません。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "主要な高値・安値がともに切り上がっています。ただし将来の上昇は保証されません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-022",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "主要高値が1,500→1,430→1,350円、主要安値が1,400→1,320→1,240円。どの状態に近い？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "全期間横ばい",
+          "explanation": "価格帯が下方へ移動。"
+        },
+        {
+          "id": "o2",
+          "text": "上昇トレンド",
+          "explanation": "高値・安値が低下。"
+        },
+        {
+          "id": "o3",
+          "text": "下落トレンド",
+          "explanation": "高値と安値の両方が切り下がるのは下落トレンドの典型です。"
+        },
+        {
+          "id": "o4",
+          "text": "上方ブレイク",
+          "explanation": "高値更新がない。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "高値と安値の両方が切り下がるのは下落トレンドの典型です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-023",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "数週間、株価が1,000〜1,100円を往復し、明確な高値・安値更新がない。何と呼ぶ？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "急上昇トレンド",
+          "explanation": "一定の範囲内で推移。"
+        },
+        {
+          "id": "o2",
+          "text": "上昇バンドウォーク",
+          "explanation": "バンド沿いの上昇とは限らない。"
+        },
+        {
+          "id": "o3",
+          "text": "レンジ相場",
+          "explanation": "レンジ相場は一定の価格帯で上下する状態。範囲を突破するまでは方向が明確でない場合があります。"
+        },
+        {
+          "id": "o4",
+          "text": "決算発表",
+          "explanation": "相場構造とイベントは別。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "レンジ相場は一定の価格帯で上下する状態。範囲を突破するまでは方向が明確でない場合があります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-024",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "過去に何度か1,000円付近で下げ止まった。一般にこの価格帯は何と呼ばれる？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "支持帯（サポート）",
+          "explanation": "支持帯は過去に下落が止まりやすかった価格領域です。割り込むこともあります。"
+        },
+        {
+          "id": "o2",
+          "text": "平均出来高",
+          "explanation": "取引量の平均。"
+        },
+        {
+          "id": "o3",
+          "text": "抵抗帯",
+          "explanation": "通常は上値を抑える付近。"
+        },
+        {
+          "id": "o4",
+          "text": "始値",
+          "explanation": "特定期間の最初の約定価格。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "支持帯は過去に下落が止まりやすかった価格領域です。割り込むこともあります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-025",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "過去に何度も1,500円付近で上昇が止まった。一般にこの価格帯は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "スプレッド",
+          "explanation": "売買気配の差。"
+        },
+        {
+          "id": "o2",
+          "text": "抵抗帯（レジスタンス）",
+          "explanation": "抵抗帯は上昇が止まった価格領域。出来高や終値の突破、再度の反落などを確認します。"
+        },
+        {
+          "id": "o3",
+          "text": "安値の保証",
+          "explanation": "支持も抵抗も保証ではない。"
+        },
+        {
+          "id": "o4",
+          "text": "時価総額",
+          "explanation": "企業規模。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "抵抗帯は上昇が止まった価格領域。出来高や終値の突破、再度の反落などを確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-026",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "上昇トレンド中に短期的な下落が生じた。押し目かトレンド転換かを区別する材料として適切なのは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "必ず押し目と断定",
+          "explanation": "下落転換の可能性もある。"
+        },
+        {
+          "id": "o2",
+          "text": "直近安値や支持帯の維持、反発の有無",
+          "explanation": "高値・安値の構造、支持帯、反発、出来高などを合わせ、仮説の反証条件も決めます。"
+        },
+        {
+          "id": "o3",
+          "text": "陽線の日だけ数える",
+          "explanation": "価格構造を見ていない。"
+        },
+        {
+          "id": "o4",
+          "text": "株価の末尾の数字",
+          "explanation": "判断根拠にならない。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "高値・安値の構造、支持帯、反発、出来高などを合わせ、仮説の反証条件も決めます。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-027",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "抵抗線1,500円に対し、日中高値1,530円、終値1,480円。終値での突破を条件とする教材ルールでは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "突破の条件は未成立",
+          "explanation": "日中は上抜けましたが、終値確認ルールでは未成立。日中突破と終値突破を区別します。"
+        },
+        {
+          "id": "o2",
+          "text": "突破確定",
+          "explanation": "終値は抵抗線未満。"
+        },
+        {
+          "id": "o3",
+          "text": "出来高急増が確定",
+          "explanation": "出来高は提示されていない。"
+        },
+        {
+          "id": "o4",
+          "text": "支持線が必ず1,530円になる",
+          "explanation": "根拠がない。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "日中は上抜けましたが、終値確認ルールでは未成立。日中突破と終値突破を区別します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-028",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "抵抗帯を終値で突破した翌日に再びその下へ戻った。まず考えるべきことは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "翌日は必ず再上昇する",
+          "explanation": "保証できない。"
+        },
+        {
+          "id": "o2",
+          "text": "支持帯は絶対に割れない",
+          "explanation": "支持帯も崩れる。"
+        },
+        {
+          "id": "o3",
+          "text": "以前の計画は捨てて数量を増やす",
+          "explanation": "根拠とリスクを再確認すべき。"
+        },
+        {
+          "id": "o4",
+          "text": "突破失敗の可能性を再評価する",
+          "explanation": "ブレイクアウトにはダマシがあるため、戻り方や出来高、事前に決めた無効化条件を確認します。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "ブレイクアウトにはダマシがあるため、戻り方や出来高、事前に決めた無効化条件を確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-029",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "2つの安値がほぼ同じ価格で形成された。ダブルボトムの成立を判断する追加材料として適切なのは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "出来高がゼロなら成立",
+          "explanation": "成立条件ではない。"
+        },
+        {
+          "id": "o2",
+          "text": "安値が2つあれば必ず成立",
+          "explanation": "候補段階と成立を区別する。"
+        },
+        {
+          "id": "o3",
+          "text": "中間の戻り高値を突破するか",
+          "explanation": "形状だけで確定せず、中間の高値（ネックライン）を上抜くか等を確認します。"
+        },
+        {
+          "id": "o4",
+          "text": "株価が1万円以上なら成立",
+          "explanation": "絶対価格は無関係。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "形状だけで確定せず、中間の高値（ネックライン）を上抜くか等を確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-030",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "トレンド・支持線・抵抗線",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "日足は下落基調、15分足は上昇中。これらは矛盾する？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "時間尺度が異なるため両立し得る",
+          "explanation": "短期反発が長期の下落の一部である場合があります。分析目的に合う時間足で整理します。"
+        },
+        {
+          "id": "o2",
+          "text": "15分足が必ず誤り",
+          "explanation": "どちらも期間ごとの実際の動き。"
+        },
+        {
+          "id": "o3",
+          "text": "長い足は不要",
+          "explanation": "スイングでは長い足も重要。"
+        },
+        {
+          "id": "o4",
+          "text": "日足が必ず上昇に転換する",
+          "explanation": "短期反発でも起きる。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "短期反発が長期の下落の一部である場合があります。分析目的に合う時間足で整理します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-031",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "移動平均線",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "日足の25期間単純移動平均（SMA25）は何の平均？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "直近25分の高値",
+          "explanation": "足種・価格項目が異なる。"
+        },
+        {
+          "id": "o2",
+          "text": "直近25営業日の終値",
+          "explanation": "日足のSMA25は通常、直近25本の終値の算術平均です。"
+        },
+        {
+          "id": "o3",
+          "text": "次の25日間の予想価格",
+          "explanation": "未来の価格は使わない。"
+        },
+        {
+          "id": "o4",
+          "text": "25社の株価",
+          "explanation": "他銘柄を平均しない。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "日足のSMA25は通常、直近25本の終値の算術平均です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-032",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "移動平均線",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "直近5営業日の終値が100、105、110、115、120円。5日SMAは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "110円",
+          "explanation": "(100+105+110+115+120)÷5=110円です。"
+        },
+        {
+          "id": "o2",
+          "text": "105円",
+          "explanation": "5日分の平均ではない。"
+        },
+        {
+          "id": "o3",
+          "text": "120円",
+          "explanation": "最新終値のみ。"
+        },
+        {
+          "id": "o4",
+          "text": "550円",
+          "explanation": "合計を5で割っていない。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "(100+105+110+115+120)÷5=110円です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-033",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "移動平均線",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "前日の5日SMAは200円。最も古い終値190円を除き、新しい終値215円を加える。今日のSMAは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "225円",
+          "explanation": "差額25円をそのまま加えている。"
+        },
+        {
+          "id": "o2",
+          "text": "195円",
+          "explanation": "差額の符号が逆。"
+        },
+        {
+          "id": "o3",
+          "text": "215円",
+          "explanation": "新しい終値そのもの。"
+        },
+        {
+          "id": "o4",
+          "text": "205円",
+          "explanation": "移動平均の更新量は(215−190)÷5=5円なので205円です。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "移動平均の更新量は(215−190)÷5=5円なので205円です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-034",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "移動平均線",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "SMA5とSMA75の一般的な違いは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "SMA5は出来高の平均",
+          "explanation": "価格移動平均の説明ではない。"
+        },
+        {
+          "id": "o2",
+          "text": "同じ価格系列ならSMA5の方が短期変化に反応しやすい",
+          "explanation": "短期は敏感、長期は平滑になりやすい反面、変化への追随が遅れます。"
+        },
+        {
+          "id": "o3",
+          "text": "どちらも未来を計算する",
+          "explanation": "過去データの計算。"
+        },
+        {
+          "id": "o4",
+          "text": "SMA75が必ず先に反転する",
+          "explanation": "長期間は一般に平滑化が強い。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "短期は敏感、長期は平滑になりやすい反面、変化への追随が遅れます。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-035",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "移動平均線",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "日足MA25が昨日1,300円、今日1,310円。数値から直接分かるのは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "明日の高値が1,310円",
+          "explanation": "予測値ではない。"
+        },
+        {
+          "id": "o2",
+          "text": "MA25が上向きになった",
+          "explanation": "比較した2時点で平均値が10円上昇しています。株価の直近の上下や翌日の動きとは区別します。"
+        },
+        {
+          "id": "o3",
+          "text": "全銘柄が上昇",
+          "explanation": "個別銘柄の指標。"
+        },
+        {
+          "id": "o4",
+          "text": "今日必ず陽線",
+          "explanation": "MAの傾きだけでは不明。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "比較した2時点で平均値が10円上昇しています。株価の直近の上下や翌日の動きとは区別します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-036",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "移動平均線",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "終値1,560円、SMA25が1,500円。終値の移動平均乖離率は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "+60%",
+          "explanation": "60は円の差。"
+        },
+        {
+          "id": "o2",
+          "text": "+3.85%",
+          "explanation": "株価を分母にした値。"
+        },
+        {
+          "id": "o3",
+          "text": "+4%",
+          "explanation": "(1,560−1,500)÷1,500×100=4%です。"
+        },
+        {
+          "id": "o4",
+          "text": "−4%",
+          "explanation": "終値が平均より高い。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "(1,560−1,500)÷1,500×100=4%です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-037",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "移動平均線",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "昨日MA5がMA25より下、今日MA5がMA25より上になった。何という？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "デッドクロス",
+          "explanation": "交差方向が反対。"
+        },
+        {
+          "id": "o2",
+          "text": "ゴールデンクロス",
+          "explanation": "短期平均線が長期平均線を下から上へ横切る形を指します。上昇保証ではありません。"
+        },
+        {
+          "id": "o3",
+          "text": "窓埋め",
+          "explanation": "価格帯の空白に関する用語。"
+        },
+        {
+          "id": "o4",
+          "text": "スクイーズ",
+          "explanation": "バンド幅の収縮。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "短期平均線が長期平均線を下から上へ横切る形を指します。上昇保証ではありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-038",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "移動平均線",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "短期移動平均線が長期移動平均線を上から下へ抜けた。該当する用語は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "デッドクロス",
+          "explanation": "デッドクロスは短期の平均が長期の平均を下回る変化で、売りを必ず意味するわけではありません。"
+        },
+        {
+          "id": "o2",
+          "text": "陽線",
+          "explanation": "始値と終値の関係。"
+        },
+        {
+          "id": "o3",
+          "text": "ゴールデンクロス",
+          "explanation": "下から上への交差。"
+        },
+        {
+          "id": "o4",
+          "text": "バンドウォーク",
+          "explanation": "ボリンジャーバンド沿いの動き。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "デッドクロスは短期の平均が長期の平均を下回る変化で、売りを必ず意味するわけではありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-039",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "移動平均線",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "日足が10本しかなく、外部の先行データもない。25日SMAを正確に表示するには？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "不足として表示しない",
+          "explanation": "25期間の平均には25本の有効データが必要。チャート表示の開始前に計算用データを確保する方法もあります。"
+        },
+        {
+          "id": "o2",
+          "text": "10本平均をMA25と表示する",
+          "explanation": "期間が違う。"
+        },
+        {
+          "id": "o3",
+          "text": "翌日の予想値で埋める",
+          "explanation": "未来情報を使うことになる。"
+        },
+        {
+          "id": "o4",
+          "text": "残り15本はゼロ円にする",
+          "explanation": "平均を歪める。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "25期間の平均には25本の有効データが必要。チャート表示の開始前に計算用データを確保する方法もあります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-040",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "移動平均線",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "株価がMA25を上抜けたがMA75は下向き。適切な解釈は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "MA75は故障している",
+          "explanation": "異なる期間で反応が違う。"
+        },
+        {
+          "id": "o2",
+          "text": "出来高確認は不要",
+          "explanation": "他材料で裏付けを確認できる。"
+        },
+        {
+          "id": "o3",
+          "text": "全期間の上昇が確定",
+          "explanation": "長い期間は弱いままかもしれない。"
+        },
+        {
+          "id": "o4",
+          "text": "短期改善の可能性と長期の弱さを分けて検討する",
+          "explanation": "複数の期間を使うと異なる時間尺度の構造が分かります。単一の上抜けで判断を確定しません。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "複数の期間を使うと異なる時間尺度の構造が分かります。単一の上抜けで判断を確定しません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "マネックス証券：移動平均線",
+          "locator": "https://info.monex.co.jp/technical-analysis/indicators/001.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-041",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ボリンジャーバンド",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "標準的なボリンジャーバンドの中心線は何？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "設定期間の単純移動平均線",
+          "explanation": "一般的なBBは移動平均を基準に、上下へ標準偏差の倍数を加減します。"
+        },
+        {
+          "id": "o2",
+          "text": "前日出来高",
+          "explanation": "株価系列ではない。"
+        },
+        {
+          "id": "o3",
+          "text": "RCIの平均",
+          "explanation": "別指標。"
+        },
+        {
+          "id": "o4",
+          "text": "当日の最高値",
+          "explanation": "中心線は期間平均。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "一般的なBBは移動平均を基準に、上下へ標準偏差の倍数を加減します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-042",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ボリンジャーバンド",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "中心線2,000円、標準偏差50円。±2σの上下バンドは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "上2,000円、下2,000円",
+          "explanation": "標準偏差を反映していない。"
+        },
+        {
+          "id": "o2",
+          "text": "上2,050円、下1,950円",
+          "explanation": "±1σ。"
+        },
+        {
+          "id": "o3",
+          "text": "上2,100円、下1,900円",
+          "explanation": "2×50=100円を中心線から加減します。"
+        },
+        {
+          "id": "o4",
+          "text": "上2,200円、下1,800円",
+          "explanation": "±4σに相当。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "2×50=100円を中心線から加減します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-043",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ボリンジャーバンド",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "中心線1,500円、σ=30円。同じ期間の±3σの上側バンドは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1,410円",
+          "explanation": "−3σ。"
+        },
+        {
+          "id": "o2",
+          "text": "1,590円",
+          "explanation": "1,500+3×30=1,590円です。"
+        },
+        {
+          "id": "o3",
+          "text": "1,530円",
+          "explanation": "+1σ。"
+        },
+        {
+          "id": "o4",
+          "text": "1,560円",
+          "explanation": "+2σ。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "1,500+3×30=1,590円です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-044",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "ボリンジャーバンド",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "上下のバンドが接近し、幅が小さくなる状態は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "歩み値",
+          "explanation": "約定履歴。"
+        },
+        {
+          "id": "o2",
+          "text": "エクスパンション",
+          "explanation": "バンドが広がる状態。"
+        },
+        {
+          "id": "o3",
+          "text": "スクイーズ",
+          "explanation": "スクイーズは測定期間内の価格のばらつきが縮小する状態。次の方向は不明です。"
+        },
+        {
+          "id": "o4",
+          "text": "デッドクロス",
+          "explanation": "平均線の交差。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "スクイーズは測定期間内の価格のばらつきが縮小する状態。次の方向は不明です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-045",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "ボリンジャーバンド",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "ボリンジャーバンドが広がったとき、直接読み取れることは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "必ず上昇が始まった",
+          "explanation": "下落でも拡大する。"
+        },
+        {
+          "id": "o2",
+          "text": "出来高が必ず増えた",
+          "explanation": "別のデータが必要。"
+        },
+        {
+          "id": "o3",
+          "text": "測定期間内の価格のばらつきが増した",
+          "explanation": "エクスパンションはバンド幅の拡大。上昇、下落、急な変動など方向は別に分析します。"
+        },
+        {
+          "id": "o4",
+          "text": "企業の利益が増えた",
+          "explanation": "価格の統計指標。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "エクスパンションはバンド幅の拡大。上昇、下落、急な変動など方向は別に分析します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-046",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "ボリンジャーバンド",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "株価が+2σ付近を何日も沿って上昇し、中心線も上向き。この形状は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "無風相場",
+          "explanation": "上方向の動きが示されている。"
+        },
+        {
+          "id": "o2",
+          "text": "スクイーズ確定",
+          "explanation": "バンド幅の詳細は不明。"
+        },
+        {
+          "id": "o3",
+          "text": "上方向のバンドウォーク",
+          "explanation": "強いトレンドでは外側バンドに沿うことがあります。+2σタッチ単独では反転を示しません。"
+        },
+        {
+          "id": "o4",
+          "text": "売り確定",
+          "explanation": "外側のバンド沿いに推移する場合もある。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "強いトレンドでは外側バンドに沿うことがあります。+2σタッチ単独では反転を示しません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-047",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "ボリンジャーバンド",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "株価が−3σに到達したとき、教材として妥当な解釈は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "必ず翌日反発する",
+          "explanation": "極端な値でも継続することがある。"
+        },
+        {
+          "id": "o2",
+          "text": "平均から大きく下方に離れた状態で、反発と下落継続の両方を検討する",
+          "explanation": "バンドとの距離は観察情報であり、反転の保証ではありません。トレンド、材料、出来高等も確認します。"
+        },
+        {
+          "id": "o3",
+          "text": "その日の安値が確定する",
+          "explanation": "期間途中なら更新され得る。"
+        },
+        {
+          "id": "o4",
+          "text": "損失の可能性がなくなる",
+          "explanation": "リスクは残る。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "バンドとの距離は観察情報であり、反転の保証ではありません。トレンド、材料、出来高等も確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-048",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ボリンジャーバンド",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "±2σには約95%の観測値が入るという説明を株価へ当てはめる際の注意は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "±2σ外で取引できない",
+          "explanation": "制限値幅とは異なる。"
+        },
+        {
+          "id": "o2",
+          "text": "正規分布等の仮定に基づく目安で実際の相場では保証されない",
+          "explanation": "正規分布の理論値と実際の株価分布・将来の値動きは区別します。"
+        },
+        {
+          "id": "o3",
+          "text": "明日の価格が95%の確率で範囲内と確定",
+          "explanation": "移動するバンドと未来の確率は別。"
+        },
+        {
+          "id": "o4",
+          "text": "銘柄が違っても損失確率は95%",
+          "explanation": "誤った確率解釈。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "正規分布の理論値と実際の株価分布・将来の値動きは区別します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-049",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "ボリンジャーバンド",
+      "difficulty": 3,
+      "type": "calculation",
+      "prompt": "上側バンド1,620円、下側1,380円、中心1,500円。バンド幅を中心線に対する割合で表すと？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "240%",
+          "explanation": "円をそのまま百分率にしている。"
+        },
+        {
+          "id": "o2",
+          "text": "8%",
+          "explanation": "片側の距離だけ。"
+        },
+        {
+          "id": "o3",
+          "text": "16%",
+          "explanation": "(1,620−1,380)÷1,500×100=16%です。中心線が正のときの定義です。"
+        },
+        {
+          "id": "o4",
+          "text": "24%",
+          "explanation": "幅240円を1,000で割っている。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "(1,620−1,380)÷1,500×100=16%です。中心線が正のときの定義です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-050",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "ボリンジャーバンド",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "同一期間・同一σ設定でバンド幅が狭い銘柄を見つけた。スクイーズ後のシナリオ作成として適切なのは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "σを変更して必ず利益の出る線を探す",
+          "explanation": "過剰適合の危険。"
+        },
+        {
+          "id": "o2",
+          "text": "幅が狭ければ即購入",
+          "explanation": "方向とリスクが不明。"
+        },
+        {
+          "id": "o3",
+          "text": "上昇方向だけを仮定",
+          "explanation": "下落方向もあり得る。"
+        },
+        {
+          "id": "o4",
+          "text": "上下の価格帯突破、出来高、無効化条件を事前に整理する",
+          "explanation": "スクイーズは変動の縮小を示す観察材料。方向を決めつけず、突破条件と反証を検討します。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "スクイーズは変動の縮小を示す観察材料。方向を決めつけず、突破条件と反証を検討します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "松井証券：ボリンジャーバンド（計算式・考え方）",
+          "locator": "https://www.matsui.co.jp/money-satellite/column/beginner/fx/analysis/cl-bollinger.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-051",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "RCI",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "RCIは主に何を比較する指標？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "時間の順位と価格の順位",
+          "explanation": "RCIは価格と時間の順位相関を尺度化し、一定期間の値動きの並び方を表します。"
+        },
+        {
+          "id": "o2",
+          "text": "企業の利益と株価",
+          "explanation": "PERなどの領域。"
+        },
+        {
+          "id": "o3",
+          "text": "出来高と時価総額",
+          "explanation": "順位の定義が違う。"
+        },
+        {
+          "id": "o4",
+          "text": "売り板と買い板の合計",
+          "explanation": "需給の別情報。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "RCIは価格と時間の順位相関を尺度化し、一定期間の値動きの並び方を表します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-052",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "RCI",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "一般的なRCIの値の範囲は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "0円〜株価",
+          "explanation": "通貨単位ではない。"
+        },
+        {
+          "id": "o2",
+          "text": "−10〜+10",
+          "explanation": "尺度が異なる。"
+        },
+        {
+          "id": "o3",
+          "text": "0〜100のみ",
+          "explanation": "負の相関も表す。"
+        },
+        {
+          "id": "o4",
+          "text": "−100〜+100",
+          "explanation": "RCIは通常、順位相関係数を100倍して表します。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "RCIは通常、順位相関係数を100倍して表します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-053",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "RCI",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "期間内の終値が古い順に100、105、110、115、120円と単調増加。同順位なしのRCIは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "+20",
+          "explanation": "価格差の割合ではない。"
+        },
+        {
+          "id": "o2",
+          "text": "0",
+          "explanation": "順位が完全一致している。"
+        },
+        {
+          "id": "o3",
+          "text": "−100",
+          "explanation": "単調減少なら負。"
+        },
+        {
+          "id": "o4",
+          "text": "+100",
+          "explanation": "時間と価格が同方向の完全な順位関係なので+100です。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "時間と価格が同方向の完全な順位関係なので+100です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-054",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "RCI",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "終値が古い順に120、118、115、113、110円と単調減少。同順位なしのRCIは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "0",
+          "explanation": "完全な負の順位相関。"
+        },
+        {
+          "id": "o2",
+          "text": "−10",
+          "explanation": "値幅とRCIは別。"
+        },
+        {
+          "id": "o3",
+          "text": "−100",
+          "explanation": "時間の進行と価格順位が完全に逆方向で、RCIは−100です。"
+        },
+        {
+          "id": "o4",
+          "text": "+100",
+          "explanation": "増加の場合。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "時間の進行と価格順位が完全に逆方向で、RCIは−100です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-055",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "RCI",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "期間内の価格Aが100→101→102→103円、Bが100→110→130→160円。同順位なしならRCIはどうなる？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "両方+100",
+          "explanation": "RCIは変化の大きさではなく順位関係を表すため、単調増加なら上昇率が異なっても同じ値になります。"
+        },
+        {
+          "id": "o2",
+          "text": "Bは+160",
+          "explanation": "RCIの範囲外。"
+        },
+        {
+          "id": "o3",
+          "text": "Aは−100",
+          "explanation": "方向が正。"
+        },
+        {
+          "id": "o4",
+          "text": "Bだけ+100",
+          "explanation": "Aも単調増加。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "RCIは変化の大きさではなく順位関係を表すため、単調増加なら上昇率が異なっても同じ値になります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-056",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "RCI",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "3期間で終値が古い順に100、120、110円。時間順位を古い順1,2,3、価格順位を安い順1,3,2とする。RCIは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "+50",
+          "explanation": "同順位なしの式(1−6Σd²/(n(n²−1)))×100。d²の合計は2、n=3なので50です。"
+        },
+        {
+          "id": "o2",
+          "text": "+100",
+          "explanation": "2番目と3番目の順位が不一致。"
+        },
+        {
+          "id": "o3",
+          "text": "0",
+          "explanation": "順位差平方和2を式に入れると50。"
+        },
+        {
+          "id": "o4",
+          "text": "−50",
+          "explanation": "正の相関。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "同順位なしの式(1−6Σd²/(n(n²−1)))×100。d²の合計は2、n=3なので50です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-057",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "RCI",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "同順位なしの4期間で順位差平方和が10。RCI=(1−6Σd²/(n(n²−1)))×100とすると値は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "0",
+          "explanation": "分母4×(16−1)=60、分子6×10=60。したがって0です。"
+        },
+        {
+          "id": "o2",
+          "text": "+50",
+          "explanation": "平方和が5の場合。"
+        },
+        {
+          "id": "o3",
+          "text": "−100",
+          "explanation": "平方和が20の場合。"
+        },
+        {
+          "id": "o4",
+          "text": "+100",
+          "explanation": "平方和が0の場合。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "分母4×(16−1)=60、分子6×10=60。したがって0です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-058",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "RCI",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "RCI9の「9」は日足で何を表す？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "9分間",
+          "explanation": "日足では営業日単位。"
+        },
+        {
+          "id": "o2",
+          "text": "9本の移動平均線",
+          "explanation": "RCIの設定値。"
+        },
+        {
+          "id": "o3",
+          "text": "9%の利益目標",
+          "explanation": "期間の指定。"
+        },
+        {
+          "id": "o4",
+          "text": "直近9営業日の計算期間",
+          "explanation": "RCI9は9本の足を対象に順位相関を求めます。分足なら9本の分足です。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "RCI9は9本の足を対象に順位相関を求めます。分足なら9本の分足です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-059",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "RCI",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "RCI9がRCI52より細かく上下しやすい理由は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "RCI52は計算されていない",
+          "explanation": "計算期間の差。"
+        },
+        {
+          "id": "o2",
+          "text": "RCI52は将来データを用いる",
+          "explanation": "過去の期間を使用する。"
+        },
+        {
+          "id": "o3",
+          "text": "短い計算期間は直近の価格順位変化の影響を受けやすい",
+          "explanation": "短期と長期のRCIは同じ原理ですが観測範囲が違うため、反応が異なります。"
+        },
+        {
+          "id": "o4",
+          "text": "RCI9は価格そのもの",
+          "explanation": "順位相関指標。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "短期と長期のRCIは同じ原理ですが観測範囲が違うため、反応が異なります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-060",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "RCI",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "短期RCIが−90→−65→−30と上昇した。この事実だけから言えることは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "株価が必ず30%上がった",
+          "explanation": "RCIと騰落率は別。"
+        },
+        {
+          "id": "o2",
+          "text": "短い期間で価格と時間の順位関係が改善した",
+          "explanation": "短期RCIの上昇は順位関係の変化。価格の支持・抵抗や他の時間尺度とともに確認します。"
+        },
+        {
+          "id": "o3",
+          "text": "長期トレンド転換確定",
+          "explanation": "長期の情報がない。"
+        },
+        {
+          "id": "o4",
+          "text": "損切り不要",
+          "explanation": "指標でリスクは消えない。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "短期RCIの上昇は順位関係の変化。価格の支持・抵抗や他の時間尺度とともに確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-061",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "RCI",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "RCI9が+95で横ばい、株価は上昇を続けている。適切な説明は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "出来高が必ずゼロ",
+          "explanation": "関係がない。"
+        },
+        {
+          "id": "o2",
+          "text": "RCIが+80以上なら必ず売る",
+          "explanation": "普遍ルールではない。"
+        },
+        {
+          "id": "o3",
+          "text": "高値圏に張り付くこともあり、即反落を意味しない",
+          "explanation": "強いトレンドでは高水準のRCIが継続する場合があります。"
+        },
+        {
+          "id": "o4",
+          "text": "RCIの計算誤り",
+          "explanation": "単調増加時は高水準を維持し得る。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "強いトレンドでは高水準のRCIが継続する場合があります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-062",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "RCI",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "RCI9が−85から上向き、RCI26と52は大きくマイナスで下向き。どう整理する？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "RCI9だけで買いを確定",
+          "explanation": "他条件を無視している。"
+        },
+        {
+          "id": "o2",
+          "text": "3期間とも上向き",
+          "explanation": "中長期は下向き。"
+        },
+        {
+          "id": "o3",
+          "text": "短期反発候補だが中長期の弱さも残る",
+          "explanation": "時間尺度が異なる信号を分け、短期の改善が中長期の転換になるかを確認します。"
+        },
+        {
+          "id": "o4",
+          "text": "長期上昇確定",
+          "explanation": "根拠が足りない。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "時間尺度が異なる信号を分け、短期の改善が中長期の転換になるかを確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-063",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "RCI",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "RCI9が+90から+40へ低下する一方、RCI52は+70で上向き。読み取りとして妥当なのは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "短期の勢いが弱まる一方、長期の順位関係は比較的強い",
+          "explanation": "短期の冷却と長期の強さが併存する例です。価格構造と反証条件を確認します。"
+        },
+        {
+          "id": "o2",
+          "text": "長期の下落が確定",
+          "explanation": "RCI52は上向き。"
+        },
+        {
+          "id": "o3",
+          "text": "全時間軸で同じ状態",
+          "explanation": "短期と長期で違う。"
+        },
+        {
+          "id": "o4",
+          "text": "必ず暴落する",
+          "explanation": "価格の将来は不明。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "短期の冷却と長期の強さが併存する例です。価格構造と反証条件を確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-064",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "RCI",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "RCI計算期間内の終値に同じ価格が複数ある場合、適切な統計処理の一例は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "必ず+100とする",
+          "explanation": "順位相関を無視。"
+        },
+        {
+          "id": "o2",
+          "text": "同値の足はすべて削除する",
+          "explanation": "計算期間を変えてしまう。"
+        },
+        {
+          "id": "o3",
+          "text": "同じ価格を無断で異なる価格へ変える",
+          "explanation": "データを改変している。"
+        },
+        {
+          "id": "o4",
+          "text": "同値に平均順位を与え、順位の相関係数を計算する",
+          "explanation": "平均順位を使うSpearman相関は同順位に対応します。実際のツールの定義は確認し、全同値など相関未定義の場合は区別します。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "平均順位を使うSpearman相関は同順位に対応します。実際のツールの定義は確認し、全同値など相関未定義の場合は区別します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-065",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "RCI",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "日足RCI9が低水準から反転したが、株価は直近安値を割り込み、出来高も急増した。何を重視して判断を組み立てる？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "安値割れはすべて無視する",
+          "explanation": "反証材料になり得る。"
+        },
+        {
+          "id": "o2",
+          "text": "指標の改善と価格・出来高の弱さを別々の根拠として再評価する",
+          "explanation": "指標には限界があります。反転仮説と下落継続仮説を比較し、観察条件を明確にします。"
+        },
+        {
+          "id": "o3",
+          "text": "出来高が多いので売り注文しかない",
+          "explanation": "約定には買い手もいる。"
+        },
+        {
+          "id": "o4",
+          "text": "RCI反転だけで上昇確定",
+          "explanation": "価格の弱さを無視。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "指標には限界があります。反転仮説と下落継続仮説を比較し、観察条件を明確にします。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "時事通信社：順位相関指数（RCI）",
+          "locator": "https://info.jiji.com/nxweb/help-mainj/settei/indicator/rci.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "JFX：RCI（順位相関指数）の定義",
+          "locator": "https://www.jfx.co.jp/technical/",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-066",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "出来高・売買代金",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "100株の売りと100株の買いが1回約定。東証の出来高として数える株数は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1株",
+          "explanation": "約定回数と株数を混同。"
+        },
+        {
+          "id": "o2",
+          "text": "100株",
+          "explanation": "出来高は成立株数を片道で数えます。"
+        },
+        {
+          "id": "o3",
+          "text": "0株",
+          "explanation": "約定が成立している。"
+        },
+        {
+          "id": "o4",
+          "text": "200株",
+          "explanation": "売りと買いを二重計上。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "出来高は成立株数を片道で数えます。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-067",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "出来高・売買代金",
+      "difficulty": 1,
+      "type": "calculation",
+      "prompt": "1,000円で100株、1,020円で200株が約定。合計売買代金は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "304,000円",
+          "explanation": "1,000×100+1,020×200=304,000円。売買代金は約定ごとの価格×数量の合計です。"
+        },
+        {
+          "id": "o2",
+          "text": "300,000円",
+          "explanation": "全て1,000円で計算。"
+        },
+        {
+          "id": "o3",
+          "text": "300円",
+          "explanation": "数量を金額と混同。"
+        },
+        {
+          "id": "o4",
+          "text": "306,000円",
+          "explanation": "全て1,020円で計算。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "1,000×100+1,020×200=304,000円。売買代金は約定ごとの価格×数量の合計です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "日本取引所グループ：売買代金",
+          "locator": "https://www.jpx.co.jp/glossary/ha/357.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-068",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "出来高・売買代金",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "出来高の棒が赤色だった。色の意味としてまず確認すべきことは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "売り注文がゼロだった",
+          "explanation": "板とは異なる。"
+        },
+        {
+          "id": "o2",
+          "text": "買い手だけが存在した",
+          "explanation": "売買には両者が必要。"
+        },
+        {
+          "id": "o3",
+          "text": "利用ツールが採用する色分けの基準",
+          "explanation": "色は陽線・陰線、前日比、直前約定比など設定によります。買い株数そのものではありません。"
+        },
+        {
+          "id": "o4",
+          "text": "必ず前日比で上昇した",
+          "explanation": "ツールにより基準が異なる。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "色は陽線・陰線、前日比、直前約定比など設定によります。買い株数そのものではありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-069",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "出来高・売買代金",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "前20営業日の平均出来高が200万株、当日の出来高が350万株。倍率は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "2.75倍",
+          "explanation": "平均分を重ねて足している。"
+        },
+        {
+          "id": "o2",
+          "text": "150倍",
+          "explanation": "差を倍率にしている。"
+        },
+        {
+          "id": "o3",
+          "text": "0.57倍",
+          "explanation": "分母と分子が逆。"
+        },
+        {
+          "id": "o4",
+          "text": "1.75倍",
+          "explanation": "350÷200=1.75倍。平均に当日を含めるかは計算条件を確認します。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "350÷200=1.75倍。平均に当日を含めるかは計算条件を確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-070",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "出来高・売買代金",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "5営業日の出来高が100、120、80、150、50万株。平均は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "120万株",
+          "explanation": "一日の値。"
+        },
+        {
+          "id": "o2",
+          "text": "500万株",
+          "explanation": "合計値。"
+        },
+        {
+          "id": "o3",
+          "text": "100万株",
+          "explanation": "5日分の合計500万株÷5=100万株です。"
+        },
+        {
+          "id": "o4",
+          "text": "80万株",
+          "explanation": "一日の値。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "5日分の合計500万株÷5=100万株です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-071",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "出来高・売買代金",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "抵抗帯を終値で上抜け、当日の出来高は前20日平均の2倍だった。読み取りとして適切なのは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "価格突破に活発な売買が伴った",
+          "explanation": "出来高は突破の状況を補足します。継続には翌日以降の価格や需給も確認します。"
+        },
+        {
+          "id": "o2",
+          "text": "必ず上昇が続く",
+          "explanation": "ダマシもあり得る。"
+        },
+        {
+          "id": "o3",
+          "text": "売買代金は必ず2倍",
+          "explanation": "価格水準も関係する。"
+        },
+        {
+          "id": "o4",
+          "text": "買い注文だけが約定した",
+          "explanation": "売り手も必要。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "出来高は突破の状況を補足します。継続には翌日以降の価格や需給も確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-072",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "出来高・売買代金",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "株価が連日下落し、出来高は平均を大きく上回った。合理的な解釈は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "買い手がいない",
+          "explanation": "成立した取引には買い手がいる。"
+        },
+        {
+          "id": "o2",
+          "text": "売買がなかった",
+          "explanation": "出来高は多い。"
+        },
+        {
+          "id": "o3",
+          "text": "出来高が多いので必ず底打ち",
+          "explanation": "投げ売りや継続もあり得る。"
+        },
+        {
+          "id": "o4",
+          "text": "活発な取引を伴った下落であり、継続や反発を別途評価する",
+          "explanation": "価格と出来高の組み合わせから状況を読みますが、方向の継続を保証しません。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "価格と出来高の組み合わせから状況を読みますが、方向の継続を保証しません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-073",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "出来高・売買代金",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "株価上昇中に出来高が減少した。これだけで断定できないことは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "価格が上昇したこと",
+          "explanation": "問題の条件にある。"
+        },
+        {
+          "id": "o2",
+          "text": "出来高と価格の動きが異なること",
+          "explanation": "条件から分かる。"
+        },
+        {
+          "id": "o3",
+          "text": "明日必ず下落すること",
+          "explanation": "上昇時の出来高減少は確認材料ですが、売り手の減少などもあり解釈は一つではありません。"
+        },
+        {
+          "id": "o4",
+          "text": "取引量が減ったこと",
+          "explanation": "出来高の比較から読み取れる。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "上昇時の出来高減少は確認材料ですが、売り手の減少などもあり解釈は一つではありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-074",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "出来高・売買代金",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "午前10時時点の出来高80万株を前日1日全体の200万株と比較した。改善すべき比較方法は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "時価総額だけで比較",
+          "explanation": "取引時間の問題が解消しない。"
+        },
+        {
+          "id": "o2",
+          "text": "当日の出来高をゼロにする",
+          "explanation": "実データを消すことになる。"
+        },
+        {
+          "id": "o3",
+          "text": "必ず前日より低いと判定",
+          "explanation": "比較時間が違う。"
+        },
+        {
+          "id": "o4",
+          "text": "同時刻までの過去の平均出来高と比較する",
+          "explanation": "日中の途中値は同じ時間帯・経過時間で比較すると、時間帯ごとの取引量の偏りを抑えられます。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "日中の途中値は同じ時間帯・経過時間で比較すると、時間帯ごとの取引量の偏りを抑えられます。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-075",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "出来高・売買代金",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "前日終値1,000円から大幅下落した日に出来高も急増した。決算発表があった場合の対応として学習上適切なのは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "価格・出来高に加え決算内容や開示、翌日の動きも確認する",
+          "explanation": "イベントによる価格変動は指標だけでは説明できません。発表資料と市場の反応を分けて確認します。"
+        },
+        {
+          "id": "o2",
+          "text": "下ヒゲがあれば開示を無視する",
+          "explanation": "材料による変化も重要。"
+        },
+        {
+          "id": "o3",
+          "text": "必ず翌日全戻しすると決める",
+          "explanation": "保証なし。"
+        },
+        {
+          "id": "o4",
+          "text": "出来高だけで企業利益を推定する",
+          "explanation": "取引量からは利益は不明。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "イベントによる価格変動は指標だけでは説明できません。発表資料と市場の反応を分けて確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買高",
+          "locator": "https://www.jpx.co.jp/glossary/ha/359.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-076",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "板情報・歩み値",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "板情報が示すのは主に何？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "翌日の確定株価",
+          "explanation": "未約定注文は変化する。"
+        },
+        {
+          "id": "o2",
+          "text": "企業の発行済株式数",
+          "explanation": "企業情報。"
+        },
+        {
+          "id": "o3",
+          "text": "現在提示されている未約定の注文価格と数量",
+          "explanation": "板は注文状況。実際に成立した取引は歩み値や出来高で確認します。"
+        },
+        {
+          "id": "o4",
+          "text": "過去の確定利益",
+          "explanation": "取引履歴の損益とは異なる。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "板は注文状況。実際に成立した取引は歩み値や出来高で確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買成立の方法",
+          "locator": "https://www.jpx.co.jp/equities/trading/domestic/04.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-077",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "板情報・歩み値",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "売り気配が1,505円、1,510円、1,520円。最良売気配は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1,520円",
+          "explanation": "最も高い売り価格。"
+        },
+        {
+          "id": "o2",
+          "text": "1,500円",
+          "explanation": "提示されていない。"
+        },
+        {
+          "id": "o3",
+          "text": "1,510円",
+          "explanation": "最も安い売り価格ではない。"
+        },
+        {
+          "id": "o4",
+          "text": "1,505円",
+          "explanation": "最良売気配は現在の売り注文のうち最も低い価格です。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "最良売気配は現在の売り注文のうち最も低い価格です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買成立の方法",
+          "locator": "https://www.jpx.co.jp/equities/trading/domestic/04.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-078",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "板情報・歩み値",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "買い気配が1,498円、1,495円、1,490円。最良買気配は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1,500円",
+          "explanation": "提示されていない。"
+        },
+        {
+          "id": "o2",
+          "text": "1,490円",
+          "explanation": "最も低い買い価格。"
+        },
+        {
+          "id": "o3",
+          "text": "1,495円",
+          "explanation": "最高の買い価格ではない。"
+        },
+        {
+          "id": "o4",
+          "text": "1,498円",
+          "explanation": "最良買気配は現在の買い注文のうち最も高い価格です。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "最良買気配は現在の買い注文のうち最も高い価格です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買成立の方法",
+          "locator": "https://www.jpx.co.jp/equities/trading/domestic/04.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-079",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "板情報・歩み値",
+      "difficulty": 1,
+      "type": "calculation",
+      "prompt": "最良売気配2,542円、最良買気配2,541.5円。スプレッドは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1円",
+          "explanation": "差は0.5円。"
+        },
+        {
+          "id": "o2",
+          "text": "0.5円",
+          "explanation": "売気配−買気配=2,542−2,541.5=0.5円です。"
+        },
+        {
+          "id": "o3",
+          "text": "2,541.5円",
+          "explanation": "買い気配そのもの。"
+        },
+        {
+          "id": "o4",
+          "text": "5,083.5円",
+          "explanation": "合計ではない。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "売気配−買気配=2,542−2,541.5=0.5円です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買成立の方法",
+          "locator": "https://www.jpx.co.jp/equities/trading/domestic/04.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-080",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "板情報・歩み値",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "一般的な板表示でOVERとUNDERは何を表す？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "将来の高値と安値",
+          "explanation": "未約定注文である。"
+        },
+        {
+          "id": "o2",
+          "text": "表示範囲より上の売り注文と下の買い注文の合計数量",
+          "explanation": "表示範囲外の注文をまとめた値です。表示仕様はツールによって異なります。"
+        },
+        {
+          "id": "o3",
+          "text": "証券口座の現金残高",
+          "explanation": "板の数量。"
+        },
+        {
+          "id": "o4",
+          "text": "実際の上昇株数と下落株数",
+          "explanation": "成約済みの統計ではない。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "表示範囲外の注文をまとめた値です。表示仕様はツールによって異なります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-081",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "板情報・歩み値",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "最良売気配1,351円に500株ある。ザラ場で成行買い300株がこの板だけで成立し、追加・取消はない。残数量は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "500株",
+          "explanation": "消化された数量を反映していない。"
+        },
+        {
+          "id": "o2",
+          "text": "800株",
+          "explanation": "買いが成立したため減る。"
+        },
+        {
+          "id": "o3",
+          "text": "0株",
+          "explanation": "300株しか成立していない。"
+        },
+        {
+          "id": "o4",
+          "text": "200株",
+          "explanation": "500−300=200株。歩み値には300株の約定が記録されます。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "500−300=200株。歩み値には300株の約定が記録されます。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買成立の方法",
+          "locator": "https://www.jpx.co.jp/equities/trading/domestic/04.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-082",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "板情報・歩み値",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "売り板500株のうち200株が取消され、売買は成立していない。歩み値と出来高は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "出来高だけ200株増える",
+          "explanation": "約定がない。"
+        },
+        {
+          "id": "o2",
+          "text": "歩み値に200株の取引が追加",
+          "explanation": "取消と約定を混同。"
+        },
+        {
+          "id": "o3",
+          "text": "どちらも追加されない",
+          "explanation": "注文の取消は未成立注文の変更。実際の約定ではないため出来高や歩み値は増えません。"
+        },
+        {
+          "id": "o4",
+          "text": "出来高が200株減る",
+          "explanation": "既に成立した取引は取消されない。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "注文の取消は未成立注文の変更。実際の約定ではないため出来高や歩み値は増えません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買成立の方法",
+          "locator": "https://www.jpx.co.jp/equities/trading/domestic/04.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-083",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "板情報・歩み値",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "指値買いで1,500円を指定する。通常の価格条件は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "必ず1,500円で全株約定する",
+          "explanation": "相手注文が不足する場合がある。"
+        },
+        {
+          "id": "o2",
+          "text": "1,500円以上なら成行として買う",
+          "explanation": "買い指値の条件と逆。"
+        },
+        {
+          "id": "o3",
+          "text": "1,500円以下で買う注文",
+          "explanation": "指値は許容する価格を指定します。価格条件を満たしても約定保証はありません。"
+        },
+        {
+          "id": "o4",
+          "text": "終値でだけ約定する",
+          "explanation": "注文条件次第。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "指値は許容する価格を指定します。価格条件を満たしても約定保証はありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買成立の方法",
+          "locator": "https://www.jpx.co.jp/equities/trading/domestic/04.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-084",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "day",
+      "category": "板情報・歩み値",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "売り板は1,000円に100株、1,005円に200株。ザラ場で成行買い250株がこの板で全量約定し、追加・取消なし。平均約定価格は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "1,000円",
+          "explanation": "全株が最良価格では成立しない。"
+        },
+        {
+          "id": "o2",
+          "text": "1,003円",
+          "explanation": "(100×1,000+150×1,005)÷250=1,003円。成行では複数価格にまたがる可能性があります。"
+        },
+        {
+          "id": "o3",
+          "text": "1,005円",
+          "explanation": "100株は1,000円で成立。"
+        },
+        {
+          "id": "o4",
+          "text": "1,002.5円",
+          "explanation": "価格の単純平均で数量を無視。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "(100×1,000+150×1,005)÷250=1,003円。成行では複数価格にまたがる可能性があります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買成立の方法",
+          "locator": "https://www.jpx.co.jp/equities/trading/domestic/04.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-085",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "板情報・歩み値",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "UNDERがOVERの3倍ある。この情報だけで一番妥当な解釈は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "買い約定が売り約定の3倍",
+          "explanation": "未約定数量と出来高が異なる。"
+        },
+        {
+          "id": "o2",
+          "text": "翌日の上昇確定",
+          "explanation": "注文は取消・変更可能。"
+        },
+        {
+          "id": "o3",
+          "text": "損切りは不要",
+          "explanation": "価格変動リスクは残る。"
+        },
+        {
+          "id": "o4",
+          "text": "表示範囲外の買い注文数量が多いが、上昇を保証しない",
+          "explanation": "板は一時点の注文情報です。価格との距離、約定や取消、チャートの動きも確認します。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "板は一時点の注文情報です。価格との距離、約定や取消、チャートの動きも確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本取引所グループ：売買成立の方法",
+          "locator": "https://www.jpx.co.jp/equities/trading/domestic/04.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-086",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "市場環境・セクター分析",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "日経平均株価とTOPIXの算出方法の違いとして適切なのは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "日経平均は時価総額加重、TOPIXは株価平均型",
+          "explanation": "逆。"
+        },
+        {
+          "id": "o2",
+          "text": "両方とも出来高の単純平均",
+          "explanation": "株価指数の算出方法ではない。"
+        },
+        {
+          "id": "o3",
+          "text": "両方とも米国株の指数",
+          "explanation": "日本株の指数。"
+        },
+        {
+          "id": "o4",
+          "text": "日経平均は株価平均型、TOPIXは浮動株ベースの時価総額加重型",
+          "explanation": "指数の対象や重み付けによって、同じ日でも動きが異なる場合があります。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "指数の対象や重み付けによって、同じ日でも動きが異なる場合があります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本経済新聞社：日経平均プロフィル",
+          "locator": "https://indexes.nikkei.co.jp/nkave/index/profile?cid=3&idx=nk225",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "日本取引所グループ：株価指数FAQ",
+          "locator": "https://www.jpx.co.jp/faq/stock_price_index.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-087",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "市場環境・セクター分析",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "SOX指数は主にどの業種の動きを表す？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "半導体関連",
+          "explanation": "SOXは米国市場の半導体関連指数。日本の半導体株と連動する場合もありますが一対一ではありません。"
+        },
+        {
+          "id": "o2",
+          "text": "世界の全上場株式",
+          "explanation": "業種に特化した指数。"
+        },
+        {
+          "id": "o3",
+          "text": "日本の銀行だけ",
+          "explanation": "SOXとは異なる。"
+        },
+        {
+          "id": "o4",
+          "text": "国内不動産だけ",
+          "explanation": "SOXとは異なる。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "SOXは米国市場の半導体関連指数。日本の半導体株と連動する場合もありますが一対一ではありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "Nasdaq：PHLX Semiconductor Sector Index",
+          "locator": "https://indexes.nasdaqomx.com/Index/Overview/SOX",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-088",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "common",
+      "category": "市場環境・セクター分析",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "ドル円が1ドル150円から155円になった。円の対ドルでの変化は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "円安・ドル高",
+          "explanation": "1ドルを得るための円が増えるため、対ドルでは円安です。"
+        },
+        {
+          "id": "o2",
+          "text": "日本株が必ず上昇",
+          "explanation": "為替の影響は企業ごとに異なる。"
+        },
+        {
+          "id": "o3",
+          "text": "円とドルの価値は変わらない",
+          "explanation": "交換比率が変わった。"
+        },
+        {
+          "id": "o4",
+          "text": "円高・ドル安",
+          "explanation": "ドル取得に必要な円が増えている。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "1ドルを得るための円が増えるため、対ドルでは円安です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-089",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "市場環境・セクター分析",
+      "difficulty": 1,
+      "type": "text",
+      "prompt": "セクターの意味は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "事業分野などによって分類された企業群",
+          "explanation": "セクター比較は業種ごとの強弱を捉える方法。分類は提供元によって異なる場合があります。"
+        },
+        {
+          "id": "o2",
+          "text": "ローソク足のサイズ",
+          "explanation": "チャートの描画。"
+        },
+        {
+          "id": "o3",
+          "text": "株の購入単価",
+          "explanation": "価格情報。"
+        },
+        {
+          "id": "o4",
+          "text": "1回の注文数量",
+          "explanation": "注文情報。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "セクター比較は業種ごとの強弱を捉える方法。分類は提供元によって異なる場合があります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-090",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "市場環境・セクター分析",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "ヒートマップの四角の面積が大きい銘柄を見つけた。大型株と判断する前に何を確認する？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "上昇色であることだけ",
+          "explanation": "色は騰落率のことが多い。"
+        },
+        {
+          "id": "o2",
+          "text": "面積が時価総額を表す設定かどうか",
+          "explanation": "ヒートマップの面積と色の凡例を確認します。サイズが出来高や売買代金の場合もあります。"
+        },
+        {
+          "id": "o3",
+          "text": "株価が高いかのみ",
+          "explanation": "株価だけでは規模を示さない。"
+        },
+        {
+          "id": "o4",
+          "text": "表示時刻だけ",
+          "explanation": "面積の意味が不明。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "ヒートマップの面積と色の凡例を確認します。サイズが出来高や売買代金の場合もあります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-091",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "市場環境・セクター分析",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "同じ日の個別銘柄は+2.4%、日経平均は+0.7%。パフォーマンスの差（百分率ポイント）は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "−1.7ポイント",
+          "explanation": "銘柄の方が上昇率が高い。"
+        },
+        {
+          "id": "o2",
+          "text": "+3.1ポイント",
+          "explanation": "足している。"
+        },
+        {
+          "id": "o3",
+          "text": "+1.7ポイント",
+          "explanation": "2.4−0.7=1.7ポイント。ここでは同期間の単純な騰落率差を使います。"
+        },
+        {
+          "id": "o4",
+          "text": "+2.4ポイント",
+          "explanation": "指数との差を取っていない。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "2.4−0.7=1.7ポイント。ここでは同期間の単純な騰落率差を使います。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-092",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "市場環境・セクター分析",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "日経平均が−2.0%、監視銘柄が−0.5%。相対的な強さの解釈は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "銘柄は下落したが指数より1.5ポイント強い",
+          "explanation": "相対的な強さと絶対的な上昇は異なります。"
+        },
+        {
+          "id": "o2",
+          "text": "銘柄は絶対的に上昇",
+          "explanation": "騰落率はマイナス。"
+        },
+        {
+          "id": "o3",
+          "text": "指数より弱い",
+          "explanation": "下落幅は小さい。"
+        },
+        {
+          "id": "o4",
+          "text": "銘柄の上昇が保証された",
+          "explanation": "相対比較は将来の予測ではない。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "相対的な強さと絶対的な上昇は異なります。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-093",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "市場環境・セクター分析",
+      "difficulty": 2,
+      "type": "text",
+      "prompt": "日経平均の当日騰落率と銘柄の1ヶ月騰落率をそのまま比べた。問題点は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "銘柄価格を円で表したこと",
+          "explanation": "問題は期間差。"
+        },
+        {
+          "id": "o2",
+          "text": "騰落率が百分率であること",
+          "explanation": "比較には一般的な表現。"
+        },
+        {
+          "id": "o3",
+          "text": "指数が複数銘柄から構成されること",
+          "explanation": "比較対象として適切な場合がある。"
+        },
+        {
+          "id": "o4",
+          "text": "比較期間が一致していない",
+          "explanation": "同じ開始日・終了日、できれば同じ基準で比較します。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "同じ開始日・終了日、できれば同じ基準で比較します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-094",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "市場環境・セクター分析",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "指数が上昇している一方、値下がり銘柄数が値上がり銘柄数を大幅に上回る。どう判断する？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "全銘柄が上昇している",
+          "explanation": "騰落銘柄数と矛盾。"
+        },
+        {
+          "id": "o2",
+          "text": "一部の影響力の大きい銘柄等が指数を押し上げた可能性を検討する",
+          "explanation": "指数の騰落と市場の広がりは別です。構成銘柄の寄与と騰落銘柄数を確認します。"
+        },
+        {
+          "id": "o3",
+          "text": "指数は間違いと断定する",
+          "explanation": "加重方式により起き得る。"
+        },
+        {
+          "id": "o4",
+          "text": "個別銘柄はすべて買い候補",
+          "explanation": "市場の広がりは弱い可能性。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "指数の騰落と市場の広がりは別です。構成銘柄の寄与と騰落銘柄数を確認します。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        },
+        {
+          "title": "日本経済新聞社：日経平均プロフィル",
+          "locator": "https://indexes.nikkei.co.jp/nkave/index/profile?cid=3&idx=nk225",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        },
+        {
+          "title": "日本取引所グループ：株価指数FAQ",
+          "locator": "https://www.jpx.co.jp/faq/stock_price_index.html",
+          "note": "定義・仕組みの参考資料。確認日：2026-12-31。問題・数値例・解説は独自作成。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-095",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "市場環境・セクター分析",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "半導体関連セクターは上昇、監視銘柄は下落。分析手順として合理的なのは？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "企業固有の材料を無視する",
+          "explanation": "弱さの原因候補を失う。"
+        },
+        {
+          "id": "o2",
+          "text": "セクターが上昇したので銘柄の値上がり確定",
+          "explanation": "個別材料で差が出る。"
+        },
+        {
+          "id": "o3",
+          "text": "同業比較、企業固有の材料、価格と出来高を確認する",
+          "explanation": "全体→セクター→個別の順に強弱を確認し、同じセクター内でも差が生じる理由を調べます。"
+        },
+        {
+          "id": "o4",
+          "text": "指数だけでその銘柄の将来価格を決める",
+          "explanation": "保証できない。"
+        }
+      ],
+      "correctOptionId": "o3",
+      "explanation": "全体→セクター→個別の順に強弱を確認し、同じセクター内でも差が生じる理由を調べます。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-096",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "リスク管理・実践判断",
+      "difficulty": 2,
+      "type": "calculation",
+      "prompt": "2,950円で100株購入し3,150円で全株売却。税・手数料を除く利益は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "20,000円",
+          "explanation": "(3,150−2,950)×100=20,000円です。"
+        },
+        {
+          "id": "o2",
+          "text": "200円",
+          "explanation": "1株当たりの利益。"
+        },
+        {
+          "id": "o3",
+          "text": "29,500円",
+          "explanation": "購入代金の一部。"
+        },
+        {
+          "id": "o4",
+          "text": "315,000円",
+          "explanation": "売却代金であり利益ではない。"
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "(3,150−2,950)×100=20,000円です。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-097",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "リスク管理・実践判断",
+      "difficulty": 3,
+      "type": "calculation",
+      "prompt": "購入予定2,800円、損切り想定2,710円、許容損失2万円、100株単位。手数料・滑りを除いた最大株数は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "100株",
+          "explanation": "条件を満たすが最大ではない。"
+        },
+        {
+          "id": "o2",
+          "text": "222株",
+          "explanation": "100株単位に合わない。"
+        },
+        {
+          "id": "o3",
+          "text": "300株",
+          "explanation": "27,000円で上限を超える。"
+        },
+        {
+          "id": "o4",
+          "text": "200株",
+          "explanation": "1株90円の想定損失。20,000÷90=222.22…株を100株単位で切り下げて200株です。実損失は価格の飛びや滑りで超過し得ます。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "1株90円の想定損失。20,000÷90=222.22…株を100株単位で切り下げて200株です。実損失は価格の飛びや滑りで超過し得ます。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-098",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "リスク管理・実践判断",
+      "difficulty": 3,
+      "type": "calculation",
+      "prompt": "勝率40%、平均利益3万円、平均損失1.5万円。費用を無視した1取引当たりの期待値は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "+12,000円",
+          "explanation": "勝ちの寄与のみ。"
+        },
+        {
+          "id": "o2",
+          "text": "−3,000円",
+          "explanation": "差の符号が逆。"
+        },
+        {
+          "id": "o3",
+          "text": "+15,000円",
+          "explanation": "勝率を反映していない。"
+        },
+        {
+          "id": "o4",
+          "text": "+3,000円",
+          "explanation": "0.4×30,000−0.6×15,000=3,000円。過去の成績が将来も継続する保証はありません。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "0.4×30,000−0.6×15,000=3,000円。過去の成績が将来も継続する保証はありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-099",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "リスク管理・実践判断",
+      "difficulty": 3,
+      "type": "text",
+      "prompt": "逆指値の売りが2,700円で発動する設定でも、翌日2,550円へ窓を開けた場合の注意は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "逆指値なら取引相手が必ずいる",
+          "explanation": "流動性などに依存。"
+        },
+        {
+          "id": "o2",
+          "text": "自動的に損失ゼロ",
+          "explanation": "価格差は残る。"
+        },
+        {
+          "id": "o3",
+          "text": "必ず2,700円で成立",
+          "explanation": "発動と約定は別。"
+        },
+        {
+          "id": "o4",
+          "text": "発動価格での売却が保証されず、損失が想定を超える可能性がある",
+          "explanation": "逆指値は条件到達時に注文を出す仕組み。注文種別などにより未約定や想定外価格の約定があり得ます。"
+        }
+      ],
+      "correctOptionId": "o4",
+      "explanation": "逆指値は条件到達時に注文を出す仕組み。注文種別などにより未約定や想定外価格の約定があり得ます。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    },
+    {
+      "id": "isshi-study-v1-100",
+      "revision": 1,
+      "authorId": "demo-author",
+      "ruleSetId": "demo-rules",
+      "ruleVersion": "1.0",
+      "style": "swing",
+      "category": "リスク管理・実践判断",
+      "difficulty": 4,
+      "type": "text",
+      "prompt": "架空銘柄は指数より強く、短期RCIは反転、抵抗帯は未突破。学習用ルールは「終値で抵抗帯突破・出来高が平均1.5倍以上・許容損失内」の全条件を要求。出来高倍率1.2倍。最も適切な判断は？",
+      "options": [
+        {
+          "id": "o1",
+          "text": "RCIだけで買う",
+          "explanation": "突破と出来高が未達。"
+        },
+        {
+          "id": "o2",
+          "text": "未達条件を記録し、今回のルールでは見送る",
+          "explanation": "この架空ルールでは複数条件の全成立が必要です。見送る判断も分析の一部であり、実際の売買推奨ではありません。"
+        },
+        {
+          "id": "o3",
+          "text": "許容損失を増やして条件を無視する",
+          "explanation": "条件の未達は解消しない。"
+        },
+        {
+          "id": "o4",
+          "text": "相対的な強さだけで購入する",
+          "explanation": "必要条件が不足。"
+        }
+      ],
+      "correctOptionId": "o2",
+      "explanation": "この架空ルールでは複数条件の全成立が必要です。見送る判断も分析の一部であり、実際の売買推奨ではありません。",
+      "sources": [
+        {
+          "title": "株の学び場：独自作成・学習教材 v1.0",
+          "locator": "問題文の条件・定義・計算例",
+          "note": "架空例または一般的な学習上の説明。個別銘柄の売買推奨ではなく、運用成果を保証しません。"
+        }
+      ],
+      "imageId": null,
+      "explanationImageId": null,
+      "createdAt": "2026-12-31T12:00:00.000Z",
+      "updatedAt": "2026-12-31T12:00:00.000Z",
+      "active": true
+    }
+  ],
+  "exportedAt": "2026-12-31T12:00:00.000Z"
+}

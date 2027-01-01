@@ -1,0 +1,43 @@
+import 'fake-indexeddb/auto';
+import Dexie from 'dexie';
+import { afterEach, expect, it } from 'vitest';
+import { TrainingDB } from '../src/data/db';
+import { registerChart, startChartPractice, submitChartAnswer, validateChartImage } from '../src/data/chartPractice';
+import { chartPrompt } from '../src/domain/chartPractice';
+let db: TrainingDB;
+const png = () => new Blob([new Uint8Array([137,80,78,71,13,10,26,10])], {type:'image/png'});
+const input = {title:'検証用画像',asOf:'2025-01-10',source:'テスト専用',rule:'観察練習・v1'};
+afterEach(async () => { await db?.delete(); });
+it('v1からv2に移行して既存の回答データを保持する', async () => {
+  const name='migration-'+crypto.randomUUID(); const old=new Dexie(name);
+  old.version(1).stores({questions:'id,category,authorId,ruleSetId',authors:'id',ruleSets:'id,authorId',assets:'id',attempts:'id,&[sessionId+questionId],sessionId,questionId,answeredAt',progress:'questionId,dueDate',sessions:'id,status',bookmarks:'questionId',settings:'key'});
+  await old.table('attempts').put({id:'existing',sessionId:'s',questionId:'q',correct:true}); old.close();
+  db=new TrainingDB(name);await db.open();
+  expect((await db.attempts.get('existing'))?.correct).toBe(true);
+  expect(await db.charts.count()).toBe(0);expect(await db.chartPractices.count()).toBe(0);
+});
+it('画像と出典を保存し、二重回答を防ぎ4回答で完了・4択成績を変更しない', async () => {
+  db=new TrainingDB('charts-'+crypto.randomUUID());
+  const chart=await registerChart(input,png(),'テスト画像',db);
+  expect((await db.assets.get(chart.assetId))?.blob.size).toBe(8);
+  const practice=await startChartPractice(chart.id,db);
+  const results=await Promise.allSettled([submitChartAnswer(practice.id,0,'見送る',db),submitChartAnswer(practice.id,0,'見送る',db)]);
+  expect(results.filter(r=>r.status==='fulfilled')).toHaveLength(1);
+  await expect(submitChartAnswer(practice.id,1,'  ',db)).rejects.toThrow();
+  await submitChartAnswer(practice.id,1,'条件が未成立',db);
+  expect(chartPrompt(2,['見送る'])).toContain('もう一度');
+  expect(chartPrompt(2,['買う'])).toContain('損切り価格');
+  await submitChartAnswer(practice.id,2,'条件が成立したら検討',db);
+  const completed=await submitChartAnswer(practice.id,3,'不足している条件を確認できた',db);
+  expect(completed.status).toBe('completed');expect(completed.answers).toHaveLength(4);
+  expect(await db.attempts.count()).toBe(0);
+  await expect(submitChartAnswer(practice.id,4,'追加',db)).rejects.toThrow();
+});
+it('不正画像・サイズ超過・参照日不正の登録は何も保存しない', async () => {
+  db=new TrainingDB('invalid-charts-'+crypto.randomUUID());
+  await expect(validateChartImage(new Blob(['<svg/>'],{type:'image/svg+xml'}))).rejects.toThrow();
+  await expect(validateChartImage(new Blob(['not PNG'],{type:'image/png'}))).rejects.toThrow();
+  await expect(validateChartImage(new Blob([new Uint8Array(5*1024*1024+1)],{type:'image/png'}))).rejects.toThrow();
+  await expect(registerChart({...input,asOf:'2025-02-30'},png(),'画像',db)).rejects.toThrow();
+  expect(await db.charts.count()).toBe(0);expect(await db.assets.count()).toBe(0);
+});
